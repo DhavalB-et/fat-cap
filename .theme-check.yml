@@ -1,0 +1,8 @@
+MatchingTranslations:
+  enabled: false
+TemplateLength:
+  enabled: false
+
+# Tailwind compiled output: generated, not hand-written Liquid
+ignore:
+  - assets/application.css.liquid
